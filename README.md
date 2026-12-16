@@ -4,7 +4,7 @@
 
 Ce dépôt présente mes travaux pratiques réalisés dans le cadre de ma formation à l'administration et à l'automatisation avec PowerShell (AZ-040).
 
-Les exercices sont réalisés dans un environnement virtualisé sous Windows Server 2022, avec Active Directory Domain Services (AD DS).
+Les exercices sont réalisés dans un environnement virtualisé avec **Oracle VM VirtualBox**, sous **Windows Server 2022**, avec Active Directory Domain Services (AD DS).
 
 L'objectif est de développer des compétences pratiques en administration des systèmes Windows, gestion des identités et automatisation des tâches administratives avec PowerShell.
 
@@ -14,7 +14,7 @@ L'objectif est de développer des compétences pratiques en administration des s
 
 **10 exercices réalisés :**
 
-1. Installation de Windows Server 2022, déploiement d'Active Directory Domain Services (AD DS) et création des unités organisationnelles (OU).
+1. Installation de Windows Server 2022 dans VirtualBox, déploiement d'Active Directory Domain Services (AD DS) et création des unités organisationnelles (OU).
 2. Création manuelle de comptes utilisateurs avec `New-ADUser`.
 3. Importation en masse d'utilisateurs depuis un fichier CSV avec `ForEach`, incluant les adresses e-mail.
 4. Exploration et découverte de la structure du domaine Active Directory.
@@ -29,7 +29,7 @@ L'objectif est de développer des compétences pratiques en administration des s
 
 ### TP2 – PowerShell Scripting
 
-Travaux pratiques consacrés aux fondamentaux et aux mécanismes avancés du scripting PowerShell :
+Travaux pratiques consacrés aux fondamentaux et aux mécanismes du scripting PowerShell :
 
 - Déclaration et manipulation des variables.
 - Conditions et structures de contrôle.
@@ -52,7 +52,7 @@ Mise en pratique des compétences acquises à travers un projet d'automatisation
 - Création d'une arborescence d'unités organisationnelles : Marketing, Management, CreationContenu et Digital.
 - Importation automatisée de 10 utilisateurs depuis un fichier CSV.
 - Création de comptes avec génération des identifiants SAM et UPN.
-- Gestion des groupes de sécurité et affectation des utilisateurs.
+- Création et gestion de groupes de sécurité et affectation des utilisateurs.
 - Gestion des erreurs avec `Try/Catch`.
 - Journalisation des opérations dans un fichier log.
 - Génération automatique d'un rapport HTML présentant les utilisateurs et leurs services.
@@ -63,6 +63,7 @@ Mise en pratique des compétences acquises à travers un projet d'automatisation
 
 | Technologie | Utilisation |
 |---|---|
+| Oracle VM VirtualBox | Virtualisation des machines |
 | Windows Server 2022 | Système d'exploitation serveur |
 | Active Directory DS | Gestion des identités et des ressources |
 | PowerShell | Automatisation et administration |
@@ -70,7 +71,6 @@ Mise en pratique des compétences acquises à travers un projet d'automatisation
 | DNS | Résolution de noms |
 | CSV | Importation des utilisateurs |
 | HTML | Génération de rapports |
-| VirtualBox | Environnement de virtualisation |
 
 ## Compétences développées
 
@@ -82,12 +82,13 @@ Mise en pratique des compétences acquises à travers un projet d'automatisation
 - Utilisation des filtres PowerShell et LDAP.
 - Gestion des erreurs et journalisation.
 - Génération de rapports HTML.
+- Utilisation d'un environnement virtualisé avec VirtualBox.
 
 ## Formation
 
 **AZ-040 – Automatisation de l'administration avec Windows PowerShell**
 
-Travaux pratiques et projet réalisés dans un environnement de laboratoire.
+Travaux pratiques et projet réalisés dans un environnement de laboratoire virtualisé.
 
 ---
 
